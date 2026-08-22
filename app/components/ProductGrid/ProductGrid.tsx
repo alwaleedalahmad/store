@@ -69,7 +69,15 @@ export default function ProductGrid({
         <div className="flex flex-col md:flex-row md:items-center md:justify-between mb-8 pb-6 border-b border-slate-200">
           <div>
             <h1 className="text-3xl font-extrabold text-slate-900">
-              Live Storefront
+              <span className="relative">
+                <span
+                  className="absolute -inset-1 block -skew-y-3 bg-pink-500"
+                  aria-hidden="true"
+                ></span>
+                <span className="relative text-white">
+                  mayar
+                </span>
+              </span>
             </h1>
           </div>
           <div className="mt-4 md:mt-0 w-full md:w-80">
